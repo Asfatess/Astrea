@@ -1,0 +1,12 @@
+[package]
+name = "astrea"
+version = "0.6.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "0.20"
+winit = "0.30"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.3"
+glam = "0.27"
+env_logger = "0.11"
